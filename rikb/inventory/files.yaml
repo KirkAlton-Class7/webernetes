@@ -1,0 +1,20 @@
+revision: 2aceb0649a3ca53828cecb6cfeef133febe11f1f
+total: 699
+root_landmarks:
+  - LICENSE
+  - README.md
+  - package.json
+file_groups:
+  - extension: .ts
+    count: 645
+    kind: TypeScript
+  - extension: .md
+    count: 16
+    kind: Markdown
+  - extension: .yml
+    count: 2
+    kind: YAML
+  - extension: .yaml
+    count: 2
+    kind: YAML
+reproduce: git ls-tree -r --name-only <revision>
